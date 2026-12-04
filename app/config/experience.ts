@@ -2,9 +2,16 @@ import { Role } from '@/app/types';
 
 export const EXPERIENCE: Role[] = [
   {
+    title: 'Senior Consultant',
+    company: 'Deloitte',
+    dates: 'Dec 2026 — Present',
+    location: 'Thessaloniki (hybrid)',
+    summary: 'Onboarding and Salesforce platform training as part of the consulting practice.',
+  },
+  {
     title: 'Senior Front-end Developer',
     company: 'Draft S.A.',
-    dates: 'Apr 2025 — Present',
+    dates: 'Apr 2025 — Nov 2026',
     location: 'Remote',
     summary:
       'Lead front-end in a cross-functional startup team; built a reusable React calendar and modern tooling (Vite, React 19, TanStack Query) alongside a React Native (Expo) app.',
