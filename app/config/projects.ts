@@ -2,6 +2,17 @@ import { Project } from '@/app/types';
 
 export const PROJECTS: Project[] = [
   {
+    title: 'eslint-plugin-tailwind-design-tokens',
+    description:
+      'ESLint plugin that flags hardcoded colors, default Tailwind palette classes and arbitrary spacing values, steering you toward your design-system tokens.',
+    tags: ['TypeScript', 'ESLint', 'Tailwind'],
+    links: [
+      { label: 'npm', href: 'https://www.npmjs.com/package/eslint-plugin-tailwind-design-tokens' },
+      { label: 'GitHub', href: 'https://github.com/KMavr/eslint-plugin-tailwind-design-tokens' },
+    ],
+    slug: 'eslint-plugin-tailwind-design-tokens',
+  },
+  {
     title: 'redor.blue',
     description: 'Global social-dilemma app — live votes, per-country breakdown, 12 languages.',
     tags: ['React', 'TypeScript', 'Supabase'],
@@ -12,21 +23,9 @@ export const PROJECTS: Project[] = [
     slug: 'redor-blue',
   },
   {
-    title: 'GhostDock',
-    description:
-      'Turn any public GitHub repo into a clean, shareable product landing page in seconds.',
-    tags: ['Next.js', 'TypeScript', 'Tailwind'],
-    links: [
-      { label: 'Live', href: 'https://ghostdock.vercel.app/' },
-      { label: 'GitHub', href: 'https://github.com/KMavr/ghostdock' },
-    ],
-    slug: 'ghostdock',
-  },
-
-  {
     title: 'debtctl',
     description:
-      'Govern npm, pnpm, and yarn dependency overrides as documented technical debt. Fails CI when overrides go stale.',
+      'Govern npm/bun overrides, pnpm.overrides, and yarn resolutions as documented technical debt. Fails CI when overrides go stale.',
     tags: ['TypeScript', 'CLI', 'Node.js'],
     links: [
       { label: 'npm', href: 'https://www.npmjs.com/package/debtctl' },
@@ -35,15 +34,15 @@ export const PROJECTS: Project[] = [
     slug: 'debtctl',
   },
   {
-    title: 'eslint-plugin-tailwind-design-tokens',
+    title: 'tty-fold',
     description:
-      'ESLint plugin that flags hardcoded colors and default Tailwind palette classes, steering you toward your design-system tokens.',
-    tags: ['TypeScript', 'ESLint', 'Tailwind'],
+      'Turn raw terminal output into the text a human would have seen on screen — spinners, progress bars and redraws folded into the final result.',
+    tags: ['TypeScript', 'Node.js', 'Streams'],
     links: [
-      { label: 'npm', href: 'https://www.npmjs.com/package/eslint-plugin-tailwind-design-tokens' },
-      { label: 'GitHub', href: 'https://github.com/KMavr/eslint-plugin-tailwind-design-tokens' },
+      { label: 'npm', href: 'https://www.npmjs.com/package/tty-fold' },
+      { label: 'GitHub', href: 'https://github.com/KMavr/tty-fold' },
     ],
-    slug: 'eslint-plugin-tailwind-design-tokens',
+    slug: 'tty-fold',
   },
   {
     title: 'deeplink-doctor',
@@ -66,5 +65,16 @@ export const PROJECTS: Project[] = [
       { label: 'GitHub', href: 'https://github.com/KMavr/unmaintained' },
     ],
     slug: 'unmaintained',
+  },
+  {
+    title: 'GhostDock',
+    description:
+      'Turn any public GitHub repo into a clean, shareable product landing page in seconds.',
+    tags: ['Next.js', 'TypeScript', 'Tailwind'],
+    links: [
+      { label: 'Live', href: 'https://ghostdock.vercel.app/' },
+      { label: 'GitHub', href: 'https://github.com/KMavr/ghostdock' },
+    ],
+    slug: 'ghostdock',
   },
 ];

@@ -1,6 +1,77 @@
 import { ProjectDetail } from '@/app/types';
 
 export const PROJECT_DETAILS: Record<string, ProjectDetail> = {
+  'tty-fold': {
+    slug: 'tty-fold',
+    tagline: 'Turn raw terminal output into the text a human would have seen on screen.',
+    sections: [
+      {
+        heading: 'The problem',
+        blocks: [
+          {
+            type: 'prose',
+            text: 'Captured terminal output is full of things nobody reads: colour codes, spinner frames, progress bars redrawn hundreds of times, screens cleared and drawn again. Strip the colours and every frame is still there — a curl progress bar leaves 71 frames, a docker build keeps all 57 redraws of its step list.',
+          },
+          {
+            type: 'prose',
+            text: 'That noise makes logs hard to read, and it makes them expensive to hand to an LLM or coding agent. tty-fold replays all of it on a virtual screen and returns only the final result.',
+          },
+        ],
+      },
+      {
+        heading: 'How it works',
+        blocks: [
+          {
+            type: 'prose',
+            text: 'It interprets what the escape codes do instead of just removing them, then returns what was last on screen. Stack traces and diffs come through character for character — nothing is guessed, summarised or truncated.',
+          },
+          {
+            type: 'list',
+            items: [
+              'tidy(input, options) — the one-shot function: raw captured output in, final screen out.',
+              'createTidyStream(options) — a Node Transform stream that gives the same output however the input is chunked, and writes lines as soon as they can no longer change, so long-running output flows through.',
+              'Handles SGR styling, OSC hyperlinks and titles, carriage returns, backspace, erase in line and display, and cursor movement. Zero runtime dependencies.',
+            ],
+          },
+        ],
+      },
+      {
+        heading: 'Before and after',
+        blocks: [
+          {
+            type: 'prose',
+            text: 'A warm-cache pnpm add is 988 tokens raw. After tidy it is 161:',
+          },
+          {
+            type: 'code',
+            code: `import { tidy } from 'tty-fold';
+
+tidy('\\x1b[31mError:\\x1b[0m boom'); // 'Error: boom'
+tidy('⠋ loading\\r\\x1b[K✓ done'); // '✓ done'
+tidy('warn\\nwarn\\nwarn\\nok', { collapseRepeats: true }); // 'warn (×3)\\nok'`,
+          },
+        ],
+      },
+      {
+        heading: 'Measured, not claimed',
+        blocks: [
+          {
+            type: 'prose',
+            text: 'Benchmarked on real captures from a pty (docker build, pnpm add, tsc, vitest, git diff and more): 46,447 raw tokens drop to 3,661 with tidy, a 92% reduction, against 34% for strip-ansi. On output that is only coloured the two save about the same — strip-ansi is smaller and faster there, and the README says so.',
+          },
+        ],
+      },
+      {
+        heading: 'Scope',
+        blocks: [
+          {
+            type: 'prose',
+            text: 'Not handled yet: the alternate screen used by full-screen apps like vim or less, real tab stops, and wide characters such as CJK and emoji. For those, a full terminal emulator like @xterm/headless is the better fit.',
+          },
+        ],
+      },
+    ],
+  },
   unmaintained: {
     slug: 'unmaintained',
     tagline: 'An advisory CI check for dependency abandonment — is anyone still home?',
@@ -361,7 +432,7 @@ Due for review (1):
         blocks: [
           {
             type: 'prose',
-            text: 'v1 is a focused linter for expo-router projects. Out of scope by design: SHA-256 fingerprint verification against real signing certs (that needs EAS/Play credentials), React Navigation linking.config, and runtime/device testing, which adb and Apple’s validator already own. --json emits a stable schema for CI pipelines, and exit codes are designed to gate pull requests.',
+            text: 'A focused linter for expo-router projects. Out of scope by design: SHA-256 fingerprint verification against real signing certs (that needs EAS/Play credentials), React Navigation linking.config, and runtime/device testing, which adb and Apple’s validator already own. --json emits a stable schema for CI pipelines, and exit codes are designed to gate pull requests.',
           },
         ],
       },
