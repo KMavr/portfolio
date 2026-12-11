@@ -9,16 +9,16 @@ export const EXPERIENCE: Role[] = [
     summary: 'Onboarding and Salesforce platform training as part of the consulting practice.',
   },
   {
-    title: 'Senior Front-end Developer',
-    company: 'Draft S.A.',
+    title: 'Senior Frontend Developer (Freelance, Part-time)',
+    company: 'DRAFA',
     dates: 'Apr 2025 — Nov 2026',
     location: 'Remote',
     summary:
-      'Lead front-end in a cross-functional startup team; built a reusable React calendar and modern tooling (Vite, React 19, TanStack Query) alongside a React Native (Expo) app.',
+      'Owned the React Native (Expo) court-booking app on iOS and Android and built the React web portal used by venue admins; led frontend in a small startup team and built a reusable React calendar.',
     companyHref: 'https://www.drafa.app',
   },
   {
-    title: 'Senior Front-end Developer',
+    title: 'Senior Frontend Developer (Freelance, Part-time)',
     company: 'Pegasus ASTRO',
     dates: 'Oct 2024 — Jun 2025',
     location: 'Remote',
@@ -27,21 +27,21 @@ export const EXPERIENCE: Role[] = [
     companyHref: 'https://pegasusastro.com/',
   },
   {
-    title: 'Senior Front-end Developer',
-    company: 'Crate.io / ALPLA',
+    title: 'Senior Frontend Developer',
+    company: 'Crate.io (team acquired by ALPLA)',
     dates: 'Jul 2022 — Dec 2025',
     location: 'Remote',
     summary:
-      'Scaled a module-federated React app across multiple state solutions, supported a React Native (Android) app, and introduced Jest testing.',
+      "Maintained and scaled the React admin portal (module federation) of a platform that monitored ALPLA's machines and alerted the right people when issues arose; supported a React Native (Android) app and introduced Jest testing.",
     companyHref: 'https://www.alpla.com/',
   },
   {
-    title: 'Front-end Developer',
+    title: 'React Native Developer',
     company: 'Camelot Lottery Solutions (now Allwyn)',
     dates: 'Sep 2019 — Jun 2022',
     location: 'Remote',
     summary:
-      'Built React Native and web apps (Redux, RxJS, Vue.js) and brought unit testing into a Vue team within an Agile/Scrum environment.',
+      'Built React Native apps (Redux, RxJS) including accessibility improvements, worked on Vue.js web apps for a period, and brought unit testing into the Vue team within an Agile/Scrum environment.',
     companyHref: 'https://www.allwyn.com/',
   },
   {
