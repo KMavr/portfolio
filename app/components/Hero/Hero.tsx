@@ -11,10 +11,10 @@ function Hero() {
         </p>
       )}
       <h1 className={styles.headline}>
-        Front-end engineering for <span className={styles.accent}>production</span> systems.
+        Frontend engineering for <span className={styles.accent}>production</span> systems.
       </h1>
       <p className={styles.subline}>
-        Senior front-end engineer with {YEARS_EXPERIENCE} years of experience, building React and
+        Senior Frontend engineer with {YEARS_EXPERIENCE} years of experience, building React and
         React Native products. Based in Thessaloniki, working remotely across Europe.
       </p>
     </section>

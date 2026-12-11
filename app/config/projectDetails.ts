@@ -316,7 +316,7 @@ Due for review (1):
         blocks: [
           {
             type: 'prose',
-            text: 'React 19 + TypeScript + Vite on the front end, Tailwind v4 and Framer Motion for the interface, Vercel serverless functions and Supabase (Postgres) on the back end, deployed on Vercel.',
+            text: 'React 19 + TypeScript + Vite on the frontend, Tailwind v4 and Framer Motion for the interface, Vercel serverless functions and Supabase (Postgres) on the back end, deployed on Vercel.',
           },
         ],
       },

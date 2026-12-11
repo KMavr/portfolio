@@ -1,6 +1,6 @@
 # Konstantinos Mavrikas — Portfolio
 
-Personal portfolio and CV for a senior front-end engineer. A single-page site with deep-dive
+Personal portfolio and CV for a senior Frontend engineer. A single-page site with deep-dive
 case-study pages for selected projects.
 
 **Live:** [kmavr.dev](https://kmavr.dev)
