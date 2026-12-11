@@ -35,19 +35,19 @@
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
-    "debtctl": "^0.3.0",
+    "debtctl": "^0.5.0",
     "eslint": "^9",
-    "eslint-config-next": "16.2.7",
-    "eslint-config-prettier": "^10.1.8",
+    "eslint-config-next": "16.5.1",
+    "eslint-config-prettier": "^10.2.0",
     "eslint-plugin-import": "^2.32.0",
-    "eslint-plugin-prettier": "^5.5.6",
-    "eslint-plugin-tailwind-design-tokens": "^0.3.0",
+    "eslint-plugin-prettier": "^5.5.7",
+    "eslint-plugin-tailwind-design-tokens": "^0.5.0",
     "husky": "^9.1.7",
-    "lint-staged": "^17.0.7",
-    "prettier": "^3.8.3",
-    "prettier-plugin-tailwindcss": "^0.8.0",
+    "lint-staged": "^17.7.0",
+    "prettier": "^3.10.2",
+    "prettier-plugin-tailwindcss": "^0.8.1",
     "tailwindcss": "^4",
     "typescript": "^5",
-    "unmaintained": "^0.2.0"
+    "unmaintained": "^0.3.0"
   }
 }
