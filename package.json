@@ -39,7 +39,6 @@
     "eslint": "^9",
     "eslint-config-next": "16.5.1",
     "eslint-config-prettier": "^10.2.0",
-    "eslint-plugin-import": "^2.32.0",
     "eslint-plugin-prettier": "^5.5.7",
     "eslint-plugin-tailwind-design-tokens": "^0.5.0",
     "husky": "^9.1.7",
