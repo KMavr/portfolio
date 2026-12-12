@@ -37,6 +37,7 @@ export const SKILLS: SkillGroup[] = [
       'Figma',
       'Git',
       'GitHub Actions (CI/CD)',
+      'AI-assisted development (Claude Code)',
       'RxJS',
       'Vue.js',
       'MySQL',

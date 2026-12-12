@@ -10,7 +10,7 @@ export const YEARS_EXPERIENCE = Math.floor(
   (Date.now() - CAREER_START.getTime()) / (1000 * 60 * 60 * 24 * 365.25),
 );
 
-const BASE_DESCRIPTION = `Senior Frontend developer with ${YEARS_EXPERIENCE} years of experience, building production React and React Native products.`;
+const BASE_DESCRIPTION = `Senior Frontend developer with ${YEARS_EXPERIENCE} years of experience, building production React and React Native products with end-to-end ownership.`;
 
 export const SITE_DESCRIPTION = OPEN_TO_WORK
   ? `${BASE_DESCRIPTION} Open to work.`

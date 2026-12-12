@@ -9,30 +9,30 @@ export const EXPERIENCE: Role[] = [
     summary: 'Onboarding and Salesforce platform training as part of the consulting practice.',
   },
   {
-    title: 'Senior Frontend Developer (Freelance, Part-time)',
-    company: 'DRAFA',
+    title: 'Senior Frontend Developer',
+    company: 'DRAFA (Freelance, part-time)',
     dates: 'Apr 2025 — Nov 2026',
     location: 'Remote',
     summary:
-      'Owned the React Native (Expo) court-booking app on iOS and Android and built the React web portal used by venue admins; led frontend in a small startup team and built a reusable React calendar.',
+      'Owned the React Native (Expo) court-booking app end to end from its 2025 launch, now serving 4,000+ athletes across 15+ venues (5.0/5 on the App Store), and built the React web portal used by venue admins; led frontend in a small startup team, ran code reviews, mentored a junior developer and wrote the test suites with AI-assisted generation (Claude Code).',
     companyHref: 'https://www.drafa.app',
   },
   {
-    title: 'Senior Frontend Developer (Freelance, Part-time)',
-    company: 'Pegasus ASTRO',
+    title: 'Senior Frontend Developer',
+    company: 'Pegasus ASTRO (Freelance, part-time)',
     dates: 'Oct 2024 — Jun 2025',
     location: 'Remote',
     summary:
-      'Built a desktop application with Next.js, Electron and Zustand, implementing Figma designs in Tailwind CSS.',
+      "Co-built from scratch, with one other engineer, the desktop app (Electron, Next.js, Zustand) for Pegasus ASTRO's astrophotography devices, owning architecture and technical decisions with high autonomy.",
     companyHref: 'https://pegasusastro.com/',
   },
   {
     title: 'Senior Frontend Developer',
-    company: 'Crate.io (team acquired by ALPLA)',
+    company: 'ALPLA Group (via Crate.io)',
     dates: 'Jul 2022 — Dec 2025',
     location: 'Remote',
     summary:
-      "Maintained and scaled the React admin portal (module federation) of a platform that monitored ALPLA's machines and alerted the right people when issues arose; supported a React Native (Android) app and introduced Jest testing.",
+      "Joined Crate.io on a mature platform monitoring ALPLA's production machines, and moved to ALPLA with the product and team in 2024. Delivered complex features in both the React admin portal (module federation) that configured alerts and the React Native app that delivered them; introduced Jest unit testing and made the case for a dedicated QA team.",
     companyHref: 'https://www.alpla.com/',
   },
   {
@@ -41,7 +41,7 @@ export const EXPERIENCE: Role[] = [
     dates: 'Sep 2019 — Jun 2022',
     location: 'Remote',
     summary:
-      'Built React Native apps (Redux, RxJS) including accessibility improvements, worked on Vue.js web apps for a period, and brought unit testing into the Vue team within an Agile/Scrum environment.',
+      'Built React Native apps (Redux, RxJS), growing from mid-level scope to senior-level responsibilities; delivered accessibility improvements, worked on a Vue.js web app for a period, and brought unit testing into the Vue team within an Agile/Scrum environment.',
     companyHref: 'https://www.allwyn.com/',
   },
   {

@@ -14,23 +14,24 @@ function Hero() {
         Frontend engineering for <span className={styles.accent}>production</span> systems.
       </h1>
       <p className={styles.subline}>
-        Senior Frontend engineer with {YEARS_EXPERIENCE} years of experience, building React and
-        React Native products. Based in Thessaloniki, working remotely across Europe.
+        Senior Frontend engineer with {YEARS_EXPERIENCE} years of experience building React and
+        React Native products, owning them end to end. Based in Thessaloniki, working remotely
+        across Europe.
       </p>
     </section>
   );
 }
 
 const styles = {
-  section: cn('mx-auto w-full max-w-5xl px-6 pt-28 pb-20 sm:pt-36 sm:pb-28'),
+  section: cn('mx-auto w-full max-w-5xl px-6 pt-28 pb-16 sm:pt-36 sm:pb-20'),
   status: cn(
     'border-line text-muted inline-flex items-center gap-2 rounded-full border',
     'px-3 py-1 font-mono text-xs',
   ),
   dot: cn('bg-accent size-1.5 rounded-full'),
-  headline: cn('text-ink text-display mt-6 max-w-4xl font-semibold'),
+  headline: cn('text-ink text-display mt-6 max-w-5xl font-semibold'),
   accent: cn('text-accent'),
-  subline: cn('text-muted mt-5 max-w-xl text-lg'),
+  subline: cn('text-muted mt-5 max-w-3xl text-lg text-balance'),
 };
 
 export default Hero;
