@@ -1,5 +1,6 @@
 import ExperienceItem from '@/app/components/Experience/components/ExperienceItem/ExperienceItem';
 import { EXPERIENCE } from '@/app/config/experience';
+import { buttonStyles } from '@/lib/utils/buttonStyles';
 import { cn } from '@/lib/utils/cn';
 
 function Experience() {
@@ -11,7 +12,7 @@ function Experience() {
           href="/Konstantinos_Mavrikas_CV.pdf"
           target="_blank"
           rel="noopener noreferrer"
-          className={styles.cvLink}>
+          className={buttonStyles.primary}>
           Download CV
         </a>
       </div>
@@ -34,9 +35,8 @@ function Experience() {
 
 const styles = {
   section: cn('mx-auto w-full max-w-5xl px-6 py-16 sm:py-24'),
-  header: cn('flex items-baseline justify-between gap-4'),
+  header: cn('flex items-center justify-between gap-4'),
   heading: cn('text-ink text-2xl font-semibold sm:text-3xl'),
-  cvLink: cn('text-muted hover:text-accent font-mono text-xs transition-colors'),
   list: cn('divide-line mt-10 divide-y'),
 };
 
