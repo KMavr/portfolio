@@ -9,16 +9,16 @@ export const EXPERIENCE: Role[] = [
     summary: 'Onboarding and Salesforce platform training as part of the consulting practice.',
   },
   {
-    title: 'Senior Frontend Developer',
+    title: 'Senior Frontend Engineer',
     company: 'DRAFA (Freelance, part-time)',
     dates: 'Apr 2025 — Nov 2026',
     location: 'Remote',
     summary:
-      'Owned the React Native (Expo) court-booking app end to end from its 2025 launch, now serving 4,000+ athletes across 15+ venues (5.0/5 on the App Store), and built the React web portal used by venue admins; led frontend in a small startup team, ran code reviews, mentored a junior developer and wrote the test suites with AI-assisted generation (Claude Code).',
+      'Owned the React Native (Expo) court-booking app end to end from its 2025 launch, now serving 4,000+ athletes across 15+ venues, and built the React web portal used by venue admins; led frontend in a small startup team, ran code reviews, mentored a junior developer and wrote the test suites with AI-assisted generation (Claude Code).',
     companyHref: 'https://www.drafa.app',
   },
   {
-    title: 'Senior Frontend Developer',
+    title: 'Senior Frontend Engineer',
     company: 'Pegasus ASTRO (Freelance, part-time)',
     dates: 'Oct 2024 — Jun 2025',
     location: 'Remote',

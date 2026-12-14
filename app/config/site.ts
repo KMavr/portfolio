@@ -17,7 +17,10 @@ export const SITE_DESCRIPTION = OPEN_TO_WORK
   : BASE_DESCRIPTION;
 
 export const HERO_STATUS = OPEN_TO_WORK
-  ? 'Open to work · Remote-first · EU time zones preferred'
+  ? {
+      full: 'Open to work · Remote-first · EU time zones preferred',
+      short: 'Open to work · Remote, EU',
+    }
   : null;
 
 export const CONTACT_SUBLINE = OPEN_TO_WORK
